@@ -1,8 +1,8 @@
 # New_Hackathon_Solution-
 ## Team :
+Balraj Singh Shekhawat,
 Nirmal Pandey ,
 Parth Patkar ,
-Balraj Singh Shekhawat ,
 Shivam Srinath
 
 This project follows a real-world retail analytics pipeline where we start with corrupted/raw data, clean it based on business and data quality rules, and then use it to generate insights and machine learning predictions.
